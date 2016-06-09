@@ -7,3 +7,9 @@ Unluckily the last function has been not very well tested, and it is quite buggy
 So i decided to create such program, that could create screenshot and save it to file plus it can upload the result to image hosting service like imageshack.us or postimg.org
 
 ![main-window](http://s33.postimg.org/yy21sy0wf/QScreen_Shoot_main_window.png)
+
+This is the main window of the application.
+
+![settings-window](http://s33.postimg.org/c9kwjqapr/QScreen_Shoot_settings_window.png)
+
+It has already a simple settings dialog.
