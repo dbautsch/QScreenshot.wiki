@@ -13,3 +13,14 @@ This is the main window of the application.
 ![settings-window](http://s33.postimg.org/c9kwjqapr/QScreen_Shoot_settings_window.png)
 
 It has already a simple settings dialog.
+
+# Functionality #
+
+My main goal for this project is to get a simple but powerful utility.
+It would be nice to have:
+
+* uploading images to popular hosting services like imageshack.us, postimg.org, tinypic.pl
+* access to restricted area of the hosting services using login and password (http request)
+* user friendly interface for saving the part of the screen to file (or web)
+* multilingual interface
+* binary builds for a range of popular operating systems (Windows Vista and newer, Ubuntu, BSD, maybe Mac)
