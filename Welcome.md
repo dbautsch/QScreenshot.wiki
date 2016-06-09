@@ -24,3 +24,5 @@ It would be nice to have:
 * user friendly interface for saving the part of the screen to file (or web)
 * multilingual interface
 * binary builds for a range of popular operating systems (Windows Vista and newer, Ubuntu, BSD, maybe Mac)
+* prepackaged installer for Microsoft Windows
+* maybe in a future RPM and DEB packages
