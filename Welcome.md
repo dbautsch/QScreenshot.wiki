@@ -5,3 +5,5 @@ On my development machine, I had Linux Mint 17.3 with KDE preinstalled. It has K
 Unluckily the last function has been not very well tested, and it is quite buggy. So in order to create screen capture and send it to my friend i had to do number of steps, which is unnecessary.
 
 So i decided to create such program, that could create screenshot and save it to file plus it can upload the result to image hosting service like imageshack.us or postimg.org
+
+![main-window](http://s33.postimg.org/yy21sy0wf/QScreen_Shoot_main_window.png)
