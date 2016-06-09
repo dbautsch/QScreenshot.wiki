@@ -26,3 +26,7 @@ It would be nice to have:
 * binary builds for a range of popular operating systems (Windows Vista and newer, Ubuntu, BSD, maybe Mac)
 * prepackaged installer for Microsoft Windows
 * maybe in a future RPM and DEB packages
+
+# License #
+
+This program is open source and it is released using MIT License (https://opensource.org/licenses/MIT). You are free to edit and recompile source code.
