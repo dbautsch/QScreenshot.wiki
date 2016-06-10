@@ -27,6 +27,10 @@ It would be nice to have:
 * prepackaged installer for Microsoft Windows
 * maybe in a future RPM and DEB packages
 
+# Technology #
+
+This program has been written using Qt from digia (https://www.qt.io/) and of course C++ language. I made a decision to choose it, because of it's flexibility and cross-platform ability.
+
 # License #
 
 This program is open source and it is released using MIT License (https://opensource.org/licenses/MIT). You are free to edit and recompile source code.
